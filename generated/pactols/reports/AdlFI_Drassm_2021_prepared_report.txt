@@ -1,0 +1,153 @@
+Rapport d’enrichissement PACTOLS
+
+Fichier : AdlFI_Drassm_2021_prepared.xml
+SHA-256 du fichier : 88308745af2b351756680444aad545ba01c7ef2d8d45f7cf2e3154846fe4c184
+Référentiel PACTOLS : PACTOLS 2026-07-22 (69bf9697e24cefd645a69465bbd271702786285a)
+SHA-256 Sujets : cd38ef8bd875e96ed9220274ecc12a679b382a520779654eb3bf8141fd16e98b
+SHA-256 Chronologie : ea081dcc12d7cc1f1a74ad5aeeca2c90b1733999dba6b41f97ac85843003eaaa
+SHA-256 Concepts dépréciés : 6a60f6b3da9682d216514e9167bfee7233013000e3d1c713e493f2d400a5771b
+
+Concepts rencontrés : 336
+indexed_altlabel : 2
+indexed_exact : 314
+indexed_typographic : 7
+not_found : 13
+
+Avertissements : 2
+
+NOTICE : Au large de l’Île-de-Sein – Les atterrages de l’Île-de-Sein
+PARAGRAPHE : p201
+ZONE : subjects
+VALEUR : coche
+STATUT : indexed_altlabel
+PREFLABEL/CANDIDAT : encoche
+ARK : https://ark.frantiq.fr/ark:/26678/pcrt3qzg279cbbgbkqrbj8mq
+DÉTAIL : enrichissement effectué depuis un skos:altLabel français
+
+NOTICE : Au large de Saint-Jean-Cap-Ferrat – Pointe Saint-Hospice
+PARAGRAPHE : p764
+ZONE : subjects
+VALEUR : navire de commerce
+STATUT : indexed_altlabel
+PREFLABEL/CANDIDAT : navire marchand
+ARK : https://ark.frantiq.fr/ark:/26678/crta2cBc4b1DW
+DÉTAIL : enrichissement effectué depuis un skos:altLabel français
+
+Exceptions : 13
+
+NOTICE : Au large de Le Conquet – Barrage de pêcherie sur Kemenez en Iroise
+PARAGRAPHE : p133
+ZONE : fieldwork_method
+VALEUR : sondage programmé
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Au large de Plougastel-Daoulas – Prospections CFRA
+PARAGRAPHE : p187
+ZONE : subjects
+VALEUR : grenade
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Atlas archéologique des biens culturels maritimes de l’Arc atlantique
+PARAGRAPHE : p332
+ZONE : subjects
+VALEUR : aménagement littoral
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Au large d’Ars-en-Ré– Le Gers
+PARAGRAPHE : p348
+ZONE : fieldwork_method
+VALEUR : identification de bien culturel maritime
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Au large de Bouin – Pointe des Poloux
+PARAGRAPHE : p518
+ZONE : fieldwork_method
+VALEUR : sondage programmé
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Au large de Longeville-sur-Mer – Plage du Rocher 4
+PARAGRAPHE : p530
+ZONE : fieldwork_method
+VALEUR : prospection inventaire ou thématique
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Au large de Frontignan – Étude du doublage du Lion et du Robuste
+PARAGRAPHE : p575
+ZONE : fieldwork_method
+VALEUR : sondage programmé
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Au large de Martigues – Chantier MoMArch, Les Laurons (EA 404, EA 78, EA 412, EA 6887)
+PARAGRAPHE : p672
+ZONE : fieldwork_method
+VALEUR : sondage programmé
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Au large de Saintes-Maries-de-la-Mer – Épave Saintes-Maries 45
+PARAGRAPHE : p727
+ZONE : fieldwork_method
+VALEUR : sondage programmé
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Au large de Cannes – Fort-Royal 1
+PARAGRAPHE : p741
+ZONE : fieldwork_method
+VALEUR : sondage programmé
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Au large de Saint-Florent – Épave de la Mortella II
+PARAGRAPHE : p878
+ZONE : fieldwork_method
+VALEUR : sondage programmé
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Au large de Matoury et Macouria – Nouveau pont du Larivot, rivière Cayenne, RN 1
+PARAGRAPHE : p901
+ZONE : chronology
+VALEUR : période précolombienne
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
+
+NOTICE : Au large de Saint-Pierre – Quai des Ferries
+PARAGRAPHE : p939
+ZONE : subjects
+VALEUR : aménagement du littoral
+STATUT : not_found
+PREFLABEL/CANDIDAT : 
+ARK : 
+DÉTAIL : aucun prefLabel ou altLabel français actif, exact ou équivalent typographique unique ; XML laissé inchangé
